@@ -1,10 +1,16 @@
 # atlas-055-spectralrotator
 
-Frequency spectrum rotator plugin
+**Spectrum wheel** · Rotate a spectrum around a chosen frequency.
+
+![Atlas 055 Spectrum wheel CLAP editor with Rotation, Pivot, Radius and Blend controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [KaixoCode/SpectralRotator](https://github.com/KaixoCode/SpectralRotator) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Frequency spectrum rotator plugin
 
 ## Download (Linux & macOS CLAP)
 
